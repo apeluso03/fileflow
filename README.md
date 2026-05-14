@@ -1,6 +1,6 @@
 # FileFlow
 
-![CI](https://github.com/YOUR_GITHUB_USERNAME/fileflow/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/apeluso03/fileflow/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -37,7 +37,7 @@ All five services start with a single command and come up in the correct order v
 **Prerequisite:** Docker Desktop
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/fileflow.git
+git clone https://github.com/apeluso03/fileflow.git
 cd fileflow
 
 # Copy env config (defaults work out of the box)
